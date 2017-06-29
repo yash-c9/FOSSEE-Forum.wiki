@@ -36,7 +36,7 @@
 
     pip install -r requirements.txt
 
--Install MySQL using the following command ::
+- Install MySQL using the following command ::
 
     sudo apt-get install mysql-server
 
