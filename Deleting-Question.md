@@ -1,0 +1,3 @@
+Deleting question is three way process. A question is linked with one or more answers and answers are related with one or more comments. So first comments are to be deleted, then answers and then questions.
+Deleting a question is done by helper functions in moderator/util.py
+After deletion is successful email needs to be sent to user who asked question, user who deleted question all concerned parties mentioned in NotificationEmail table.
