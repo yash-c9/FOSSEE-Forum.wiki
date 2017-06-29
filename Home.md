@@ -6,7 +6,7 @@
 ***
 
 ### Getting the Project
-### Clone
+#### Clone
 
 - Make sure your Internet is working.
 - Clone this repo by typing ::
@@ -14,7 +14,7 @@
    git clone https://github.com/FOSSEE/FOSSEE-Forum.git
 
 
-Installation
+### Installation
 
 - Install Virtual Environment. Virtual environment is used to make the installation easier, and will help to avoid clutter in the system wide libraries. Use the following command ::
 
