@@ -1,0 +1,1 @@
+Category addition and updation is used to add new categories to a the database. Cateogry images can also be added
