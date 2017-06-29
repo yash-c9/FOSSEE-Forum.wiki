@@ -57,7 +57,7 @@
 
 - Only for Server deployment, open `FOSSEE-forums/forums/settings.py` file and make the following changes ::
 
-    DATABASES = {
+    DATABASES = {<br/>
         'default': {
         'ENGINE': 'django.db.backend.mysql',
         'NAME'  : 'forum', 
