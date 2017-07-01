@@ -79,14 +79,23 @@
 - Only for Server deployment, open `FOSSEE-forums/forums/settings.py` file and make the following changes ::
 
 `    DATABASES = {  
+
         'default': {  
+
         'ENGINE': 'django.db.backend.mysql',  
+
         'NAME'  : 'forum',   
+
         'USER': '',   
+
         'PASSWORD': '',  
+
         'HOST': '',  
+
         'PORT': '',  
+
         }
+
     }`
 
 
@@ -106,16 +115,25 @@
 
 - For development on your machine, open `FOSSEE-forums/forums/settings.py` file and make the following changes ::
 
-`    DATABASES = {`
-        `'default': {`
-        `'ENGINE': 'django.db.backend.mysql',`
-        `'NAME'  : 'forum', `
-        `'USER': db_user, `
-        `'PASSWORD': db_pass ,`
-        `'HOST': '',`
-        `'PORT': '',`
-        `}`
-    `}`
+`    DATABASES = {
+
+        'default': {
+
+        'ENGINE': 'django.db.backend.mysql',
+
+        'NAME'  : 'forum',
+
+        'USER': db_user,
+
+        'PASSWORD': db_pass ,
+
+        'HOST': '',
+
+        'PORT': '',
+
+        }
+
+    }`
 
 
 - Migrate the database using the following command ::
